@@ -1,0 +1,104 @@
+.existing-budget-card {
+  width: 100%;
+  margin-top: 25px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.existing-budget-header {
+  margin-bottom: 20px;
+}
+
+.existing-budget-header h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.existing-budget-header p {
+  margin: 5px 0 0;
+  color: #6c757d;
+}
+
+/* List */
+.existing-budget-list {
+  border: none;
+  gap: 12px;
+}
+
+/* Individual budget */
+.existing-budget-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 20px;
+
+  border: 1px solid #e5e7eb !important;
+  border-radius: 10px !important;
+
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.existing-budget-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Left side */
+.existing-budget-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.existing-budget-info h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.existing-budget-info span {
+  color: #6c757d;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+/* Right side */
+.existing-budget-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.existing-budget-details strong {
+  font-size: 1.1rem;
+}
+
+.existing-budget-details span {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+/* Empty state */
+.no-budgets-message {
+  margin: 20px 0 0;
+  text-align: center;
+  color: #6c757d;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .existing-budget-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .existing-budget-details {
+    align-items: flex-start;
+  }
+}

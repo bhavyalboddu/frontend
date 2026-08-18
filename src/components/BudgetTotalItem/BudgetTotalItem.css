@@ -1,0 +1,48 @@
+.spending-summary {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.spending-card {
+  flex: 1;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.spending-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.spending-card .card-body {
+  padding: 25px;
+}
+
+.spending-label {
+  margin-bottom: 10px;
+  color: #6c757d;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.spending-amount {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .spending-summary {
+    flex-direction: column;
+  }
+
+  .spending-card {
+    width: 100%;
+  }
+}

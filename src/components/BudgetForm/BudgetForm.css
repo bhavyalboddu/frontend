@@ -1,0 +1,85 @@
+.budget-form-card {
+  width: 100%;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.budget-form-header {
+  margin-bottom: 20px;
+}
+
+.budget-form-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.budget-form-header p {
+  margin: 5px 0 0;
+  color: #6c757d;
+}
+
+/* Horizontal layout */
+.budget-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+/* Each field */
+.budget-form > div {
+  flex: 1;
+  min-width: 140px;
+}
+
+.budget-form .form-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.budget-form .form-control,
+.budget-form .form-select {
+  min-height: 42px;
+  border-radius: 8px;
+}
+
+/* Submit button */
+.budget-submit-button {
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+/* Medium screens */
+@media (max-width: 1100px) {
+  .budget-form {
+    flex-wrap: wrap;
+  }
+
+  .budget-form > div {
+    flex: 1 1 30%;
+  }
+
+  .budget-submit-button {
+    flex: 1 1 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .budget-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .budget-form > div {
+    width: 100%;
+  }
+
+  .budget-submit-button {
+    width: 100%;
+  }
+}

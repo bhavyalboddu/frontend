@@ -1,0 +1,96 @@
+.transactions-card {
+  width: 100%;
+  margin-top: 25px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.transactions-header {
+  margin-bottom: 20px;
+}
+
+.transactions-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.transactions-header p {
+  margin: 5px 0 0;
+  color: #6c757d;
+}
+
+/* Table */
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table header */
+.transactions-table thead {
+  background-color: #f8f9fa;
+}
+
+.transactions-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6c757d;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Table rows */
+.transactions-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+/* Hover effect */
+.transactions-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Transaction name */
+.transaction-name {
+  font-weight: 600;
+  color: #212529;
+}
+
+/* Amount */
+.transaction-amount {
+  font-weight: 600;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status-badge.confirmed {
+  color: #198754;
+  background-color: #d1e7dd;
+}
+
+.status-badge.pending {
+  color: #856404;
+  background-color: #fff3cd;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .transactions-card {
+    padding: 15px;
+  }
+
+  .transactions-table {
+    min-width: 700px;
+  }
+}

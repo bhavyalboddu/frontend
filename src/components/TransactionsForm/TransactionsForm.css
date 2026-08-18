@@ -1,0 +1,83 @@
+.transaction-form-card {
+  width: 100%;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-form-header {
+  margin-bottom: 20px;
+}
+
+.transaction-form-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.transaction-form-header p {
+  margin: 5px 0 0;
+  color: #6c757d;
+}
+
+/* Horizontal form */
+.transaction-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+/* Each input group */
+.transaction-form .form-group {
+  flex: 1;
+}
+
+.transaction-form .form-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.transaction-form .form-control,
+.transaction-form .form-select {
+  min-height: 42px;
+  border-radius: 8px;
+}
+
+/* Button */
+.transaction-submit-button {
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+/* Responsive design */
+@media (max-width: 1000px) {
+  .transaction-form {
+    flex-wrap: wrap;
+  }
+
+  .transaction-form > * {
+    flex: 1 1 30%;
+  }
+
+  .transaction-submit-button {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .transaction-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .transaction-form > * {
+    width: 100%;
+  }
+
+  .transaction-submit-button {
+    width: 100%;
+  }
+}

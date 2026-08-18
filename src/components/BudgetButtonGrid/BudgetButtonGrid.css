@@ -1,0 +1,53 @@
+.budget-container {
+  min-height: 100vh;
+  padding: 40px;
+  background-color: #f4f6f8;
+}
+
+.budget-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.budget-header h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.budget-header p {
+  color: #6c757d;
+  margin: 0;
+}
+
+.budget-button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.budget-button-group .btn {
+  min-width: 110px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.budget-button-group .btn:hover {
+  transform: translateY(-2px);
+}
+
+.active-budget-button {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.budget-list-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}

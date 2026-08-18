@@ -1,0 +1,99 @@
+.budget-list {
+  border: none;
+  gap: 12px;
+}
+
+/* Individual budget card */
+.budget-list-item {
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  padding: 20px;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.budget-list-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Layout container */
+.budget-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Left side */
+.budget-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Category name */
+.budget-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #212529;
+}
+
+/* Interval information */
+.budget-subtitle {
+  font-size: 0.85rem;
+  color: #6c757d;
+  text-transform: capitalize;
+}
+
+/* Right side */
+.budget-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 180px;
+}
+
+/* Amount */
+.budget-value {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 8px;
+}
+
+/* Progress bar background */
+.budget-progress {
+  width: 180px;
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Progress bar */
+.budget-progress-bar {
+  height: 100%;
+  background-color: #28a745;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .budget-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .budget-details {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .budget-progress {
+    width: 100%;
+  }
+}
